@@ -166,7 +166,7 @@ async def start(
     music_keyboard = InlineKeyboardMarkup([
         [InlineKeyboardButton(
             "🎵 Gözlerin Elmas qo‘shig‘ini tinglash",
-            url="https://oripovibrohim63-lab.github.io/telegram-bot/",
+            url="https://youtu.be/Bx_yLttDLqw?si=IdxruuhqXhAHbJGf",
         )]
     ])
 
